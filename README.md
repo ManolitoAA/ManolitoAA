@@ -1,21 +1,20 @@
 ## Hi, I'm Manolo 👋
 
-Computer Engineer from Valencia, Spain 🇪🇸 — I learn by building things that actually run.
+Computer Engineer from Valencia, Spain 🇪— I learn by building things that actually run.
 Graduated in Computer Engineering at the **Universitat Politècnica de València (UPV)** and now doing the **MSc in AI, Big Data & Cloud at EDEM**.
 Most of my time goes into AI-powered apps, LLM agents and conversational bots for real businesses.
 
-- 🌱 Learning: AI, Big Data & Cloud, LLM agents, Embodied AI
-- 🔭 Building: AI chatbots (WhatsApp, Telegram) and side projects with React, Python and Supabase
-- 🛡️ Into: LLM security — guardrails, prompt-injection defense, output validation
-- 💬 Ask me about: Python, React, or wiring an LLM into a real product
-- 🤝 Open to: collaborations, internships/jobs (Valencia or abroad) and open source
-- 🌍 Languages: Spanish (native), English (C1)
+- Learning: AI, Big Data & Cloud, LLM agents, Embodied AI
+- Building: AI chatbots (WhatsApp, Telegram) and side projects with React, Python and Supabase
+- Ask me about: Python, React, or wiring an LLM into a real product
+- Open to: collaborations, internships/jobs (Valencia or abroad) and open source
+- Languages: Spanish (native), English (C1)
 
 ### Highlights
 
-- 🤖 **Joselito** — AI assistant on Telegram built for a real client (an optician's shop): answers customer queries, books appointments and tracks orders, with human handoff. Final degree project, graded **9.5/10**.
-- 🧠 **Beihang International Summer School** (UPV campus in Hangzhou, China) — Embodied AI & Intelligent Systems.
-- 💼 **Air Nostrum** — internship in the software development department.
+- **Joselito** — AI assistant on Telegram built for a real client (an optician's shop): answers customer queries, books appointments and tracks orders, with human handoff. Final degree project, graded **9.5/10**.
+- **Beihang International Summer School** (UPV campus in Hangzhou, China) — Embodied AI & Intelligent Systems.
+- **Air Nostrum** — internship in the software development department.
 
 ### Tech I work with
 
@@ -49,17 +48,16 @@ Ingeniero Informático de Valencia 🇪🇸 — aprendo construyendo cosas que f
 Graduado en Ingeniería Informática en la **Universitat Politècnica de València (UPV)** y ahora cursando el **Máster en IA, Big Data & Cloud en EDEM**.
 Dedico la mayor parte del tiempo a aplicaciones con IA, agentes basados en LLMs y bots conversacionales para negocios reales.
 
-- 🌱 Aprendiendo: IA, Big Data y Cloud, agentes LLM, Embodied AI
-- 🔭 Construyendo: chatbots con IA (WhatsApp, Telegram) y proyectos propios con React, Python y Supabase
-- 🛡️ Me interesa: seguridad en LLMs — guardrails, defensa frente a prompt injection, validación de salidas
-- 💬 Pregúntame sobre: Python, React o cómo integrar un LLM en un producto real
-- 🤝 Abierto a: colaborar en proyectos, prácticas/empleo (en Valencia o en el extranjero) y open source
+- Aprendiendo: IA, Big Data y Cloud, agentes LLM, Embodied AI
+- Construyendo: chatbots con IA (WhatsApp, Telegram) y proyectos propios con React, Python y Supabase
+- Pregúntame sobre: Python, React o cómo integrar un LLM en un producto real
+- Abierto a: colaborar en proyectos, prácticas/empleo (en Valencia o en el extranjero) y open source
 - 🌍 Idiomas: español (nativo), inglés (C1)
 
 ### Destacado
 
-- 🤖 **Joselito** — asistente con IA en Telegram para un cliente real (una óptica): resuelve consultas, gestiona citas y hace seguimiento de pedidos, con derivación a un humano. Mi TFG, calificado con un **9,5/10**.
-- 🧠 **Beihang International Summer School** (campus de la UPV en Hangzhou, China) — Embodied AI y Sistemas Inteligentes.
-- 💼 **Air Nostrum** — prácticas en el departamento de desarrollo de software.
+- **Joselito** — asistente con IA en Telegram para un cliente real (una óptica): resuelve consultas, gestiona citas y hace seguimiento de pedidos, con derivación a un humano. Mi TFG, calificado con un **9,5/10**.
+- **Beihang International Summer School** (campus de la UPV en Hangzhou, China) — Embodied AI y Sistemas Inteligentes.
+- **Air Nostrum** — prácticas en el departamento de desarrollo de software.
 
 </details>
