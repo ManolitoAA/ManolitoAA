@@ -4,7 +4,7 @@
 
 Hola, soy Manolo, ingeniero informático de Valencia. Estoy cursando el Máster en IA, Big Data & Cloud en EDEM.
 
-Me gusta construir con IA y datos: agentes con LLM, RAG y la infraestructura cloud que hay detrás.
+Me interesa todo el recorrido del dato: prepararlo, analizarlo, entrenar y evaluar modelos, y llevarlos a producción en la nube.
 
 ## Herramientas que uso y sigo aprendiendo
 

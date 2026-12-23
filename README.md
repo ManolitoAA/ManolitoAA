@@ -4,7 +4,7 @@
 
 Hi, I'm Manolo, a computer engineer from Valencia. I am doing the Master's in AI, Big Data & Cloud at EDEM.
 
-I like building with AI and data: LLM agents, RAG and the cloud infrastructure behind them.
+I am interested in the whole data journey: preparing and analysing data, training and evaluating models, and taking them to production in the cloud.
 
 ## Tools I use and keep learning
 
