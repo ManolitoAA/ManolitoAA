@@ -8,6 +8,6 @@ Me interesa todo el recorrido del dato: prepararlo, analizarlo, entrenar y evalu
 
 ## Herramientas que uso y sigo aprendiendo
 
-<img src="assets/tools.svg" alt="Python, PostgreSQL, Google Cloud, Gemini API, FastAPI, Docker, Terraform, GitHub Actions, Git, C# / .NET, Azure, Claude Code" width="100%">
+<img src="assets/tools.svg" alt="Python, PostgreSQL, Google Cloud, FastAPI, Docker, Terraform, GitHub Actions, Git, C# / .NET" width="100%">
 
 <p align="center"><a href="https://manolitoaa.github.io/"><img src="assets/portfolio-es.svg" alt="Ver mi portfolio" height="44"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/manolo-tortajada-cerd%C3%A0-49750b368/"><img src="assets/linkedin-es.svg" alt="Contactar en LinkedIn" height="44"></a></p>
