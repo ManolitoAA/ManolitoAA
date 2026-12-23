@@ -1,63 +1,42 @@
-## Hi, I'm Manolo 👋
+<p align="right"><b>EN</b> · <a href="README.es.md">ES</a></p>
 
-Computer Engineer from Valencia, Spain 🇪— I learn by building things that actually run.
-Graduated in Computer Engineering at the **Universitat Politècnica de València (UPV)** and now doing the **MSc in AI, Big Data & Cloud at EDEM**.
-Most of my time goes into AI-powered apps, LLM agents and conversational bots for real businesses.
+<img src="assets/header-en.svg" alt="Manolo Tortajada. Computer engineer: data, AI and cloud. Valencia, Spain" width="100%">
 
-- Learning: AI, Big Data & Cloud, LLM agents, Embodied AI
-- Building: AI chatbots (WhatsApp, Telegram) and side projects with React, Python and Supabase
-- Ask me about: Python, React, or wiring an LLM into a real product
-- Open to: collaborations, internships/jobs (Valencia or abroad) and open source
-- Languages: Spanish (native), English (C1)
+Computer Engineering graduate (UPV) and Master's student in AI, Big Data & Cloud at EDEM. I am developing an LLM assistant for a real business, with a suite to evaluate its models on accuracy, latency and cost.
 
-### Highlights
+**Looking for a junior role in data science or machine learning.**
 
-- **Joselito** — AI assistant on Telegram built for a real client (an optician's shop): answers customer queries, books appointments and tracks orders, with human handoff. Final degree project, graded **9.5/10**.
-- **Beihang International Summer School** (UPV campus in Hangzhou, China) — Embodied AI & Intelligent Systems.
-- **Air Nostrum** — internship in the software development department.
+<a href="https://www.linkedin.com/in/manolo-tortajada-cerd%C3%A0-49750b368/"><img src="assets/linkedin-en.svg" alt="Contact me on LinkedIn" height="44"></a>
 
-### Tech I work with
+<img src="assets/numbers-en.svg" alt="Thesis 9.5/10; 62 labelled cases to evaluate models; 2 automations in production; 6 months at Air Nostrum" width="100%">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat&logo=whatsapp&logoColor=white)
+## Joselito, an AI assistant for an optician's
 
-### GitHub
+It began as my final thesis (9.5/10). It is designed to serve a local optician's customers on WhatsApp and Telegram, and I am now taking it to production. The code is private because it belongs to a real business.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ManolitoAA&show_icons=true&hide_border=true&theme=transparent)
+- **Models chosen with data:** an evaluation suite with 62 labelled cases measures accuracy, confusion matrix, latency (p50/p95) and cost. I use it to compare Gemini versions.
+- **Agents with tools:** a classifier detects what the customer wants and routes it to an agent that acts through function calling.
+- **Answers based on data:** questions are answered with RAG on pgvector.
+- **Privacy by design:** personal data is masked before calling the model, and health questions go to a person.
 
-### Contact
+<img src="assets/flow-en.svg" alt="How it works: customer message, mask personal data, intent classifier, then an agent with tools, internal API and RAG, and reply; or hand over to a person" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manolo-tortajada-cerd%C3%A0-49750b368/)
+## Tools
 
-<details>
-<summary><b>🇪🇸 Español</b></summary>
+<img src="assets/tools-en.svg" alt="Python, PostgreSQL, Google Cloud, FastAPI, Terraform, GitHub Actions and Gemini API: project and Master's. Docker: Master's. C# and .NET: internship" width="100%">
 
-<br>
+Also practising pandas, scikit-learn and BigQuery in my Master's. AI-assisted development with Claude Code.
 
-## Hola, soy Manolo 👋
+## Experience and education
 
-Ingeniero Informático de Valencia 🇪🇸 — aprendo construyendo cosas que funcionan de verdad.
-Graduado en Ingeniería Informática en la **Universitat Politècnica de València (UPV)** y ahora cursando el **Máster en IA, Big Data & Cloud en EDEM**.
-Dedico la mayor parte del tiempo a aplicaciones con IA, agentes basados en LLMs y bots conversacionales para negocios reales.
+| What | Where | When |
+| --- | --- | --- |
+| **IT Systems Intern** | Air Nostrum Global Services | Jan – Jun 2026 |
+| **Master's in AI, Big Data & Cloud** | EDEM Escuela de Empresarios | 2026 – 2027 |
+| **Bachelor's Degree in Computer Engineering** | Universitat Politècnica de València | 2022 – 2026 |
+| **Summer School: Embodied AI and Intelligent Systems** | Beihang University, China | Jul 2026 |
 
-- Aprendiendo: IA, Big Data y Cloud, agentes LLM, Embodied AI
-- Construyendo: chatbots con IA (WhatsApp, Telegram) y proyectos propios con React, Python y Supabase
-- Pregúntame sobre: Python, React o cómo integrar un LLM en un producto real
-- Abierto a: colaborar en proyectos, prácticas/empleo (en Valencia o en el extranjero) y open source
-- 🌍 Idiomas: español (nativo), inglés (C1)
+At Air Nostrum I deployed two C# automations to production and improved two internal web applications.
 
-### Destacado
-
-- **Joselito** — asistente con IA en Telegram para un cliente real (una óptica): resuelve consultas, gestiona citas y hace seguimiento de pedidos, con derivación a un humano. Mi TFG, calificado con un **9,5/10**.
-- **Beihang International Summer School** (campus de la UPV en Hangzhou, China) — Embodied AI y Sistemas Inteligentes.
-- **Air Nostrum** — prácticas en el departamento de desarrollo de software.
-
-</details>
+**Languages:** Spanish (native), English (C1, Cambridge), Valencian (C1)<br>
+**Certification:** Microsoft Azure AI Fundamentals (AI-900)
